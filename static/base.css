@@ -1,0 +1,59 @@
+/* ---- Styles de la barre de navigation personnalisée ---- */
+
+.navbar {
+    border-bottom: 2px solid #5a5a5a;
+    width: 30px;
+    text-align: center;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ffffff !important; /* Force la couleur au survol si nécessaire */
+}
+
+/* ---- Styles du conteneur principal ---- */
+.container.py-4 {
+    /* Pour centrer le contenu et ajouter de la marge */
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* ---- Styles pour les messages flash ---- */
+/* Pour styliser les messages d'alerte spécifiques */
+.alert.alert-success {
+    background-color: #d4edda; /* Vert clair */
+    color: #155724; /* Texte vert foncé */
+    border-color: #c3e6cb;
+}
+
+.alert.alert-danger {
+    background-color: #f8d7da; /* Rouge clair */
+    color: #721c24; /* Texte rouge foncé */
+    border-color: #f5c6cb;
+}
+
+/* ---- Styles pour les liens ---- */
+a {
+    color: #0d6efd; /* Garde la couleur de lien par défaut de Bootstrap */
+    text-decoration: none; /* Supprime le soulignement par défaut */
+}
+
+a:hover {
+    text-decoration: underline; /* Ajoute un soulignement au survol */
+}
+
+/* ---- Styles pour le corps de la page ---- */
+body {
+    background-color: hsl(210, 92%, 47%); /* Couleur de fond légèrement grise */
+    color: #343a40; /* Couleur de texte par défaut */
+}

@@ -1,0 +1,91 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Tableau de données</title>
+</head>
+<body>
+    <h1>Données de MongoDB</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Prenom</th>
+                <th>Nom</th>
+                <th>Age</th>
+                <th>Address</th>
+                <th>Telephone</th>
+                 
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in donnees %}
+            <tr>
+                <td>{{ item.Prenom }}</td>
+                <td>{{ item.Nom }}</td>
+                <td>{{ item.Age }}</td>
+                <td>{{ item.Address }}</td>
+                <td>{{ item.Telephone }}</td>
+               
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+</body>
+</html>
+-->
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, install-scale=1.0">
+        
+    <title>Modifier un contact</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+    <h1>Modifier un contact</h1>
+      <form action="{{url_for('modifier_item', item_id=item._id)}}" method="post"> 
+        <h2>Contactez-nous</h2>
+
+
+         <div class="form-group">
+            <label for="prenom">prenom :</label>
+            <input type="text" id="prenom" name="prenom" value="{{item.prenom}}" required> <br>
+        </div>
+
+        <div class="form-group">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" value="{{item.nom}}" required>
+        </div>
+
+         <div class="form-group">
+            <label for="age">Age :</label>
+            <input type="number" id="age" name="age" value="{{item.age}}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Adress :</label>
+            <input type="email" id="address" name="address" value="{{item.address}}" required>
+        </div>
+
+         <div class="form-group">
+            <label for="telephone">Telephone :</label>
+            <input type="text" id="telephone" name="telephone" value="{{item.telephone}}" required>
+        </div>
+
+       
+
+        <button type="submit">Modifier</button>
+    </form>
+    <a href="{{ url_for('afficher_donnees') }}"></a>
+    <a href="/">Retour à la page principale</a>
+</body>
+</html>  -->
+
+
+
+ <a href="{{ url_for('supprimer_document', id=_id) }}"><button class="delete-btn" >supprimer</button></a>
